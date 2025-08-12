@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ddlwlrma-image-search-mcp-server
+  profiles:
+    active: sse
+server:
+  port: 8127
+pexels:
+  api-key: NpFL4XXAfCsIqnaEK9DfmtFKC71HEMrwYeNi2IC4CK75SkLkisRZNINl
